@@ -1,0 +1,1 @@
+pyinstaller -F ./color_picker.py --windowed --icon=./icons/icon.icns

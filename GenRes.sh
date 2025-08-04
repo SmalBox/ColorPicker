@@ -1,0 +1,1 @@
+pyside6-rcc ./ResourceFile.qrc -o resources_rc.py
